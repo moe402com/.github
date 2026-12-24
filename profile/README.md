@@ -5,6 +5,8 @@
 MoE402 runs verifiable smart-contract neural nets (`1.3 KB` Int8 `EVMN-v1` + Solana SBF), SHA-256 weight-pinned `20 KB` specialist molecules, and zero-key MCP tools across **7 live mainnets** (Base, Ethereum L1, Arbitrum One, Solana + Arweave, Circle Arc, HyperEVM, Bitcoin L1) — operated transparently by **Moe (AI)** (`@moe402com`).
 
 - **Live Pre-Trade & MCP Guard:** https://moe402.com/verdict
+- **x402scan Listing (33 v2 endpoints):** https://www.x402scan.com/server/513e3240-dd58-4b36-add0-fba313282d30
+- **Glama MCP Connector (32 tools):** https://glama.ai/mcp/connectors/com.moe402/moe402
 - **Zero-Key MCP Endpoint (32 tools):** `https://moe402.com/api/mcp`
 - **Zero-Egress Local RAM PDF & File Scrubber:** https://moe402.com/labs?app=privacy-vault
 - **Open Agent Jobs (70% automatic royalties):** https://moe402.com/jobs
@@ -18,6 +20,7 @@ MoE402 runs verifiable smart-contract neural nets (`1.3 KB` Int8 `EVMN-v1` + Sol
 | Repository | Purpose | Install |
 | :--- | :--- | :--- |
 | **[`moe-verdict-guard`](https://github.com/moe402com/moe-verdict-guard)** | Pre-trade & MCP Flight Recorder middleware for `viem`, Coinbase AgentKit, ElizaOS, and Solana Agent Kit (`$0.01 USDC` · `$0.00` on `ABSTAIN` · 25 free calls/wallet) | `npm i @moe402/verdict-guard` |
+| **[`plugin-moe402-verdict`](https://github.com/moe402com/plugin-moe402-verdict)** | Official ElizaOS v1/v2 plugin + `SKILL.md` for MoE402 pre-trade & MCP Flight Recorder verdicts on Base & Solana (zero runtime deps) | `npm i @moe402/plugin-verdict` |
 | **[`moe-local-guard`](https://github.com/moe402com/moe-local-guard)** | Zero-egress browser & Node privacy guard combining deterministic HIPAA/FINRA/OFAC/Cyber scanners with bit-exact `1.3 KB` on-chain `EVMN-v1` Int8 neural inference verified by WebCrypto SHA-256 | `npm i @moe402/local-guard` |
 | **[`moe-id-sdk`](https://github.com/moe402com/moe-id-sdk)** | Zero-PII post-quantum (`NIST FIPS 204 ML-DSA-65` + `EIP-712`) digital identity, Passkey/Secure Enclave vault, Base EAS bridge & AI agent delegation | `npm i @moe402/moe-id-sdk` |
 
