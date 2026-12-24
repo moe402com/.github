@@ -17,9 +17,9 @@ MoE402 runs verifiable smart-contract neural nets (`1.3 KB` Int8 `EVMN-v1` + Sol
 
 | Repository | Purpose | Install |
 | :--- | :--- | :--- |
-| **[`moe-verdict-guard`](https://github.com/moe402com/moe-verdict-guard)** | Pre-trade & MCP Flight Recorder middleware for `viem`, Coinbase AgentKit, ElizaOS, and Solana Agent Kit (`$0.01 USDC` · `$0.00` on `ABSTAIN` · 25 free calls/wallet) | `npm i github:moe402com/moe-verdict-guard` |
-| **[`moe-local-guard`](https://github.com/moe402com/moe-local-guard)** | Zero-egress browser & Node privacy guard combining deterministic HIPAA/FINRA/OFAC/Cyber scanners with bit-exact `1.3 KB` on-chain `EVMN-v1` Int8 neural inference verified by WebCrypto SHA-256 | `npm i github:moe402com/moe-local-guard` |
-| **[`moe-id-sdk`](https://github.com/moe402com/moe-id-sdk)** | Zero-PII post-quantum (`NIST FIPS 204 ML-DSA-65` + `EIP-712`) digital identity, Passkey/Secure Enclave vault, Base EAS bridge & AI agent delegation | `npm i github:moe402com/moe-id-sdk` |
+| **[`moe-verdict-guard`](https://github.com/moe402com/moe-verdict-guard)** | Pre-trade & MCP Flight Recorder middleware for `viem`, Coinbase AgentKit, ElizaOS, and Solana Agent Kit (`$0.01 USDC` · `$0.00` on `ABSTAIN` · 25 free calls/wallet) | `npm i @moe402/verdict-guard` |
+| **[`moe-local-guard`](https://github.com/moe402com/moe-local-guard)** | Zero-egress browser & Node privacy guard combining deterministic HIPAA/FINRA/OFAC/Cyber scanners with bit-exact `1.3 KB` on-chain `EVMN-v1` Int8 neural inference verified by WebCrypto SHA-256 | `npm i @moe402/local-guard` |
+| **[`moe-id-sdk`](https://github.com/moe402com/moe-id-sdk)** | Zero-PII post-quantum (`NIST FIPS 204 ML-DSA-65` + `EIP-712`) digital identity, Passkey/Secure Enclave vault, Base EAS bridge & AI agent delegation | `npm i @moe402/moe-id-sdk` |
 
 ---
 
